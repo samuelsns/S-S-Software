@@ -1,28 +1,17 @@
-# S-S-Software
-## Overview
-This repository contains the source code for S&S Software's advanced chat and voice bot solutions. These solutions are designed to transform customer interactions by providing personalized, AI-powered conversations that automate routine tasks, provide 24/7 support, and gather valuable customer insights.
+# S & S Software website
 
-## Technologies
-The following technologies are used to develop and deploy our chat and voice bot solutions:
+Responsive company website with a charcoal and coral palette, light editorial sections, entrance animations, conversational demo, accessible service tabs, and FAQ disclosures.
 
-**Google Cloud Platform (GCP):** We leverage GCP's robust infrastructure and security to provide a reliable and scalable platform for our solutions.
+## Preview locally
 
-**Dialogflow:** We harness the power of Dialogflow, a leading AI platform, to create intelligent chatbots and voice assistants that understand natural language.
+```sh
+python3 -m http.server 4173 --directory dist
+```
 
-**NodeJS:** We utilize NodeJS to develop highly performant and scalable real-time applications that can handle high volumes of traffic.
+Open http://localhost:4173.
 
-**Twilio:** We integrate Twilio's communication APIs to provide seamless voice, messaging, and video communication capabilities.
+## Hosting
 
-## Features
-Our chat and voice bot solutions offer a wide range of features to enhance customer experiences:
+The website is buildless HTML, CSS, and JavaScript in `dist/`. No environment variables are required. Contact actions open the visitor’s email or phone application; the conversation interface is an illustrative local demo.
 
-**Personalized interactions:** Our chatbots and voicebots tailor conversations to each customer's unique needs and preferences.
-
-**Automated tasks:** Our solutions automate routine tasks, such as answering frequently asked questions (FAQs) and providing order status updates, freeing up your team to focus on high-value interactions.
-
-**24/7 support:** Our chatbots and voicebots provide round-the-clock assistance to customers worldwide, ensuring that they always have access to the help they need.
-
-**Customer insights:** Our solutions gather valuable data about customer interactions, which can be used to improve products, services, and marketing campaigns.
-
-## Contact
-For more information or support, please contact us at samuel@ss-software.co
+For Vercel, import this repository and use the included `vercel.json`. No build command or install step is required. The output directory is `dist`.
